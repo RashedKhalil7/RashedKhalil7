@@ -67,7 +67,7 @@ An AI-powered educational application designed to help Sudanese secondary-school
 
 I enjoy solving algorithmic problems and improving my problem-solving skills.
 
-🏆 Codeforces: [Safroooot](https://codeforces.com/profile/Safroooot)
+🏆 Codeforces: [Rashed_Khalil](https://codeforces.com/profile/Rashed_Khalil)
 
 ---
 
