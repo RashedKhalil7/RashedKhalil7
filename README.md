@@ -15,11 +15,11 @@
 ### 👨‍💻 About Me
 
 - 🎓 Computer Engineering student at Al-Neelain University.
-- 💻 Interested in Backend Development and Artificial Intelligence.
+- 💻 Interested in Software Engineering and Backend Development.
 - 🐍 Experienced with Python and C++.
 - 🚀 Building backend applications using Django, DRF, and Flask.
 - 🧠 Competitive programmer with around 4 years of experience.
-- 🌱 Currently improving my skills in Machine Learning and Software Engineering.
+- 🌱 Currently improving my skills in Software Engineering.
 - 🎯 Goal: Build impactful software that solves real-world problems.
 
 ---
